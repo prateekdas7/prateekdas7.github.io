@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -69,7 +69,7 @@
                 <p class="project-meta">Agentic AI final project, Fall 2026, team of 3</p>
                 <p>A benchmark for whether LLM agents choose the right level of autonomy. 300 scenarios in matched pairs that vary ambiguity, authorization, magnitude, reversibility and third party impact, run in a mock world with 15 tools through a LangGraph agent loop and scored by a rule based classifier plus an LLM judge. 2,700 episodes across Qwen3.5 9B, Gemma 4 12B and gpt-oss 20B.</p>
                 <ul class="tags"><li>LangGraph</li><li>Ollama</li><li>LLM as judge</li><li>Bootstrap CIs</li><li>Python</li></ul>
-                <p class="project-links"><!-- TODO: <a href="REPO_OR_REPORT_URL">Code</a> --></p>
+                <p class="project-links"><a href="https://github.com/prateekdas7/autonomybench">Code</a></p>
               </div>
               <p class="metric"><strong>77 to 90%</strong><span>of the time, models executed anyway when approval was required</span></p>
             </article>
@@ -80,7 +80,7 @@
                 <p class="project-meta">Agentic AI, Fall 2026, deployed</p>
                 <p>Retrieval agent over 2,124 chunks of SEC filings with Pinecone, Cohere reranking, four query rewrites fused with RRF, and a LangGraph router that picks a strategy by confidence and retries when unsure.</p>
                 <ul class="tags"><li>LangGraph</li><li>Pinecone</li><li>Cohere Rerank</li><li>Cloudflare Workers AI</li></ul>
-                <p class="project-links"><!-- TODO: <a href="RENDER_URL">Live demo</a> --></p>
+                <p class="project-links"><a href="https://sec-filings-agent-prateek.onrender.com">Live demo</a><span class="wake-note">Free hosting, may take a minute to wake up</span></p>
               </div>
               <p class="metric"><strong>43%</strong><span>fewer model calls than the baseline, at nearly 2x the speed</span></p>
             </article>
@@ -91,7 +91,7 @@
                 <p class="project-meta">Agentic AI, Fall 2026, deployed</p>
                 <p>Triage, fixer and verifier agents that hand off to each other and verify patches in Daytona sandboxes, scored on hidden tests across 10 issues against a single agent baseline.</p>
                 <ul class="tags"><li>Multi-agent</li><li>Tool calling</li><li>Daytona</li><li>Evaluation</li></ul>
-                <p class="project-links"><!-- TODO: <a href="RENDER_URL">Live demo</a> --></p>
+                <p class="project-links"><a href="https://bug-fixing-team-ryes.onrender.com/">Live demo</a><span class="wake-note">Free hosting, may take a minute to wake up</span></p>
               </div>
               <p class="metric"><strong>0</strong><span>false “fixed” claims at 8/10 resolved, vs 2 for the single agent</span></p>
             </article>
@@ -113,7 +113,7 @@
                 <p class="project-meta">Cloud Computing capstone, 2026</p>
                 <p>Rebuilt a single server PHP and MySQL site as an internet facing ALB in front of an auto scaling EC2 group in private subnets, with RDS MySQL in its own subnets and chained least privilege security groups. Also provisioned a load balanced VPC in Terraform.</p>
                 <ul class="tags"><li>AWS</li><li>EC2 Auto Scaling</li><li>RDS</li><li>Terraform</li></ul>
-                <p class="project-links"></p>
+                <p class="project-links"><!-- TODO: add AWS repo link --></p>
               </div>
               <p class="metric"><strong>2 AZs</strong><span>with CPU target tracking for scaling</span></p>
             </article>
@@ -133,8 +133,8 @@
           <h3 class="subhead">Other work</h3>
           <ul class="compact">
             <li><b><a href="https://github.com/prateekdas7/calendar-app">Calendar App</a></b><span>Java Swing app with timezones, recurring events and ICS export. 467 JUnit tests with mutation testing.</span></li>
-            <li><b>RushB</b><span>Flask and MySQL tournament manager for CS2, with all data access through about 50 stored procedures.</span></li>
-            <li><b>Sudoku CSP solver</b><span>Backtracking with MRV and forward checking, cutting about 20,000 recursive calls to under 100.</span></li>
+            <li><b><a href="https://github.com/prateekdas7/rushB">RushB</a></b><span>Flask and MySQL tournament manager for CS2, with all data access through about 50 stored procedures.</span></li>
+            <li><b><a href="https://github.com/prateekdas7/sudoku-csp-solver">Sudoku CSP solver</a></b><span>Backtracking with MRV and forward checking, cutting about 20,000 recursive calls to under 100.</span></li>
           </ul>
         </div>
       </div>
@@ -190,7 +190,7 @@
             </li>
             <li>
               <div class="edu-head"><b>B.Tech Computer Science, VIT Vellore</b><span>2021 to 2025</span></div>
-              <span class="muted">CGPA 8.94</span>
+              <span class="muted">CGPA 8.94. Machine Learning, NLP, Design and Analysis of Algorithms</span>
             </li>
             <li>
               <div class="edu-head"><b>Certifications</b></div>
@@ -223,6 +223,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=2"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>

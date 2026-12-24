@@ -132,6 +132,8 @@ a:hover { color: var(--accent); }
 .tags li { font-size: 0.8rem; padding: 0.2rem 0.6rem; border-radius: 4px; background: var(--accent-soft); }
 .project-main > .project-links { display: flex; gap: 1.25rem; margin: 1rem 0 0; font-weight: 500; font-size: 0.95rem; }
 .project-main > .project-links:empty { display: none; }
+.project-main > .project-links { flex-wrap: wrap; align-items: baseline; }
+.wake-note { font-size: 0.82rem; font-weight: 400; color: var(--muted); }
 
 .metric { margin: 0; align-self: start; padding-left: 1rem; border-left: 2px solid var(--accent); }
 .metric strong {
